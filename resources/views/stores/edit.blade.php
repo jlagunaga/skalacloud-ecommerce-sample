@@ -171,7 +171,7 @@
                             <div>
                                 <x-input-label for="payment_instructions" value="Instrucciones de pago" class="font-bold text-gray-700" />
                                 <div class="relative">
-                                    <textarea id="payment_instructions" name="payment_instructions" type="text" class="mt-1 block w-full pl-10 border-gray-200 rounded-xl" :value="old('payment_instructions', $store->payment_instructions)" placeholder="Ej: instrucciones para ejecutar el pago" rows="4" ></textarea>
+                                    <textarea id="payment_instructions" name="payment_instructions" class="mt-1 block w-full pl-10 border-gray-200 rounded-xl" rows="4" >{{ old('payment_instructions', $store->payment_instructions) }}</textarea>
                                 </div>
                                 <x-input-error :messages="$errors->get('payment_instructions')" class="mt-2" />
                             </div>

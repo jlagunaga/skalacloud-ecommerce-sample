@@ -101,7 +101,7 @@
                                         Ver Tienda
                                     </a>
                                 </div>
-                                <a href="{{ route('stores.edit', $store) }}" target="_blank" 
+                                <a href="{{ route('stores.edit', $store) }}"
                                 class="flex items-center justify-center w-full px-4 py-2 border border-gray-300 hover:bg-gray-50 text-gray-700 text-sm font-medium rounded-lg transition-colors shadow-sm">
                                     Configuración de Tienda
                                 </a>
